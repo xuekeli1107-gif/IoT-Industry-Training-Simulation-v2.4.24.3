@@ -1,0 +1,18 @@
+# 可执行文件与安装包通过 GitHub Releases 分发，不进仓库
+*.exe
+*.msi
+
+# 运行时生成
+*.log
+xnlab_auth.ini
+
+# 编译中间产物
+bin/
+obj/
+*.user
+*.pdb
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
